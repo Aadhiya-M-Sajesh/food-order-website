@@ -24,7 +24,7 @@ header i{
 }
 header img{
     height: 50px;
-    width: 30px;
+    width: 50px;
     border: 2px;
     border-radius: 50px;
     margin-left: 30px;
@@ -399,5 +399,5 @@ color: blueviolet;
 .button:hover .circle {
   width: 220px;
   height: 220px;
-  opacity: 1;
+  opacity: 1;
 }
